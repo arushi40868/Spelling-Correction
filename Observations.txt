@@ -1,0 +1,25 @@
+Pros-
+
+The model works well with transpositions like:
+hte -> the
+
+It also works well with single insertions:
+adress -> address
+
+Single substitutions work well:
+schesule -> schedule
+
+It also works well with transpositions:
+beleive -> believe
+
+Cons-
+If there are too many spelling errors the model may fail:
+environmint -> environment
+
+If context matters it will fail because this model is word based:
+I red a book -> May leave it at red because red is a real word
+
+It could fail with proper names
+Arushi -> Not sure what it would change it too
+
+It may also fail with punctuation corrections or even spacing issues
